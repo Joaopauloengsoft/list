@@ -1,3 +1,5 @@
+package Entities;
+
 public class Funcionarios {
     private Integer id;
     private String nome;
@@ -5,6 +7,7 @@ public class Funcionarios {
 
     public Funcionarios() {
     }
+
     public Funcionarios(Integer id, String nome, double salario) {
         this.id = id;
         this.nome = nome;
@@ -37,5 +40,14 @@ public class Funcionarios {
 
     public void incrementarSalario(double porcentagem){
         this.salario += salario *porcentagem;
+    }
+
+    @Override
+    public String toString() {
+        return " " +
+                "Funcionario: " +
+                "\nId: " + id +
+                "\nNome: " + nome  +
+                "\nSalario: " + salario;
     }
 }
